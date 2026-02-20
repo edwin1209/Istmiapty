@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Istmia - 2026</title>
+</head>
+<body>
+
+    <h1>ISTMIA</h1>
+    <p>CONOCE LA CIUDAD</p>
+
+    <hr>
+
+    <nav>
+        <button onclick="document.getElementById('inicio').style.display='block'; document.getElementById('acerca').style.display='none'; document.getElementById('servicios').style.display='none'; document.getElementById('tienda').style.display='none'; document.getElementById('contacto').style.display='none';">Inicio</button>
+        <button onclick="document.getElementById('inicio').style.display='none'; document.getElementById('acerca').style.display='block'; document.getElementById('servicios').style.display='none'; document.getElementById('tienda').style.display='none'; document.getElementById('contacto').style.display='none';">Acerca de</button>
+        <button onclick="document.getElementById('inicio').style.display='none'; document.getElementById('acerca').style.display='none'; document.getElementById('servicios').style.display='block'; document.getElementById('tienda').style.display='none'; document.getElementById('contacto').style.display='none';">Servicios</button>
+        <button onclick="document.getElementById('inicio').style.display='none'; document.getElementById('acerca').style.display='none'; document.getElementById('servicios').style.display='none'; document.getElementById('tienda').style.display='block'; document.getElementById('contacto').style.display='none';">Tienda</button>
+        <button onclick="document.getElementById('inicio').style.display='none'; document.getElementById('acerca').style.display='none'; document.getElementById('servicios').style.display='none'; document.getElementById('tienda').style.display='none'; document.getElementById('contacto').style.display='block';">Contacto</button>
+    </nav>
+
+    <hr>
+
+    <div id="inicio">
+        <h2>Bienvenidos a Panamá</h2>
+        <img src="https://static.wixstatic.com/media/b0712a_70138a3f38a3498d9cbda0dbe716b578~mv2.jpg/v1/fill/w_980,h_735,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/b0712a_70138a3f38a3498d9cbda0dbe716b578~mv2.jpg" width="600">
+        <p>Panamá es más que un destino; es el puente que une al mundo. En Istmia, rendimos homenaje a los rincones más emblemáticos del país, desde la ingeniería monumental del Canal hasta la elegancia de su skyline contemporáneo. Bienvenido a la plataforma definitiva para conocer, invertir y vivir los sitios que hacen de Panamá un lugar único en el globo.</p>
+    </div>
+
+    <div id="acerca" style="display:none;">
+        <h2>Acerca de Istmia</h2>
+        <p>"Nacimos en el corazón del Hub de las Américas con un propósito claro: redefinir la forma en que el mundo interactúa con Panamá. Istmia es una plataforma diseñada para el explorador moderno y el visionario de negocios que valora la autenticidad."</p>
+        <img src="https://static.wixstatic.com/media/b0712a_08c33a0d51e5450ea0d9f17d6ba8a91e~mv2.jpg/v1/fill/w_868,h_579,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/b0712a_08c33a0d51e5450ea0d9f17d6ba8a91e~mv2.jpg" width="600">
+        <ul>
+            <li>Aventura: Explora lo desconocido.</li>
+            <li>Seguridad: Confianza en cada paso.</li>
+            <li>Vivencias: Momentos que perduran.</li>
+        </ul>
+    </div>
+
+    <div id="servicios" style="display:none;">
+        <h2>Servicios y Rutas</h2>
+        <h3>Tabla de Precios Propuestos</h3>
+        <table border="1">
+            <tr>
+                <th>Ruta</th>
+                <th>Precio</th>
+            </tr>
+            <tr>
+                <td>Ruta Canal</td>
+                <td>B/. 50.00</td>
+            </tr>
+            <tr>
+                <td>Tour Casco Antiguo</td>
+                <td>B/. 45.00</td>
+            </tr>
+            <tr>
+                <td>Taller de Cocina</td>
+                <td>B/. 30.00</td>
+            </tr>
+        </table>
+        
+        <h3>Imágenes de Rutas</h3>
+        <img src="https://static.wixstatic.com/media/b0712a_d42f2096aa8a43afb69d4a21260badd5~mv2.jpg/v1/fit/w_500,h_500,q_80/b0712a_d42f2096aa8a43afb69d4a21260badd5~mv2.jpg" width="300">
+        <p>Ruta Canal de Panamá</p>
+        
+        <img src="https://static.wixstatic.com/media/b0712a_0b7198b0e28149cca51ab5dbc8718024~mv2.jpg/v1/fit/w_500,h_500,q_80/b0712a_0b7198b0e28149cca51ab5dbc8718024~mv2.jpg" width="300">
+        <p>Tour Casco Antiguo</p>
+
+        <p><strong>Testimonio:</strong> "Lo que más valoramos de Istmia es su respeto por el patrimonio histórico." — Julián Salazar.</p>
+    </div>
+
+    <div id="tienda" style="display:none;">
+        <h2>Tienda de Productos</h2>
+        <img src="https://static.wixstatic.com/media/b0712a_b66d3e01d1a646dc98ec43f50d5f4346~mv2.jpg/v1/fill/w_300,h_200,al_c,q_80/b0712a_b66d3e01d1a646dc98ec43f50d5f4346~mv2.jpg" width="200">
+        <p>Souvenir Istmia PTY - B/. 15.00</p>
+        
+        <img src="https://static.wixstatic.com/media/11062b_158b7169a3464809b34d5a7d0f66a26f~mv2.jpeg/v1/fit/w_300,h_300,q_80/11062b_158b7169a3464809b34d5a7d0f66a26f~mv2.jpeg" width="200">
+        <p>Kit Gastronómico - B/. 25.00</p>
+    </div>
+
+    <div id="contacto" style="display:none;">
+        <h2>Ubicación y Contacto</h2>
+        <p>Dirección: PH Alai, Vía España 3417, Ciudad de Panamá.</p>
+        <p><a href="https://maps.app.goo.gl/qxEC3PpJkcLXfSa57">Haga clic aquí para ver en Google Maps</a></p>
+    </div>
+
+    <hr>
+
+    <footer>
+        <p>ISTMIA PTY</p>
+        <p>© 2026 CREADO POR JESSICA RODRIGUEZ Y EDWIN PITTÍ</p>
+    </footer>
+
+</body>
+</html>
